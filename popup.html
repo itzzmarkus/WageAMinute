@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Wage a Minute!</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap"
+          rel="stylesheet">
+</head>
+<body class="bg-gray-950 text-white font-[Inter] w-96 h-80 mx-auto">
+<div class="flex flex-col h-full items-center justify-center p-6">
+    <h1 class="font-black text-4xl text-center flex items-center justify-center gap-x-3 flex-wrap select-none leading-relaxed">
+        How much is your
+        <div class="relative inline-block">
+            <button
+                    type="button"
+                    id="dropdown-trigger"
+                    aria-haspopup="menu"
+                    aria-expanded="false"
+                    aria-controls="dropdown-menu"
+                    class="cursor-pointer border-b-4 border-dotted border-lime-400 text-lime-400 hover:text-lime-300 hover:border-lime-300 focus:outline-none focus:border-lime-300 focus:text-lime-300 transition-colors"
+            >
+                <span id="selected-value">hourly</span>
+            </button>
+
+            <div
+                    id="dropdown-menu"
+                    role="menu"
+                    class="absolute left-1/2 -translate-x-1/2 top-full mt-4 hidden bg-gray-900/90 backdrop-blur-md border border-gray-700/50 rounded-2xl shadow-2xl p-1.5 min-w-[100px] z-50 animate-in fade-in slide-in-from-top-3 duration-200"
+            >
+                <div class="flex flex-col gap-1">
+                    <button
+                            type="button"
+                            data-value="hourly"
+                            role="menuitem"
+                            class="dropdown-item w-full text-center font-bold text-xl tracking-wide px-4 py-3 rounded-xl text-gray-300 hover:text-lime-300 hover:bg-lime-400/10 focus:outline-none focus:bg-lime-400/10 focus:text-lime-300 transition-all block"
+                    >
+                        hourly
+                    </button>
+                    <button
+                            type="button"
+                            data-value="yearly"
+                            role="menuitem"
+                            class="dropdown-item w-full text-center font-bold text-xl tracking-wide px-4 py-3 rounded-xl text-gray-300 hover:text-lime-300 hover:bg-lime-400/10 focus:outline-none focus:bg-lime-400/10 focus:text-lime-300 transition-all block"
+                    >
+                        yearly
+                    </button>
+                </div>
+            </div>
+        </div>
+        wage?
+    </h1>
+
+    <div class="mt-8 w-full max-w-xs">
+        <div class="flex items-center rounded-md pl-3 outline-1 bg-gray-800 -outline-offset-1 outline-gray-600 has-[input:focus-within]:outline-2 has-[input:focus-within]:-outline-offset-2 has-[input:focus-within]:outline-lime-300">
+            <div class="shrink-0 text-base text-gray-400 select-none sm:text-lg" id="currency-symbol">$</div>
+            <input id="price" type="number" name="price" placeholder="0.00" step="0.01" min="0"
+                   class="block min-w-0 grow py-2 pr-3 pl-1 text-base text-white placeholder:text-gray-500 bg-transparent focus:outline-none sm:text-lg"/>
+            <div class="grid shrink-0 grid-cols-1 focus-within:relative">
+                <select id="currency" name="currency" aria-label="Currency"
+                        class="col-start-1 row-start-1 w-full appearance-none rounded-md bg-transparent py-2 pr-7 pl-3 text-base text-gray-400 *:bg-gray-800 placeholder:text-gray-500 focus:outline-2 focus:-outline-offset-2 focus:outline-lime-300 sm:text-lg cursor-pointer">
+                    <option value="CAD">CAD</option>
+                    <option value="USD">USD</option>
+                    <option value="EUR">EUR</option>
+                </select>
+                <svg viewBox="0 0 16 16" fill="currentColor" data-slot="icon" aria-hidden="true"
+                     class="pointer-events-none col-start-1 row-start-1 mr-2 size-5 self-center justify-self-end text-gray-400 sm:size-4">
+                    <path d="M4.22 6.22a.75.75 0 0 1 1.06 0L8 8.94l2.72-2.72a.75.75 0 1 1 1.06 1.06l-3.25 3.25a.75.75 0 0 1-1.06 0L4.22 7.28a.75.75 0 0 1 0-1.06Z"
+                          clip-rule="evenodd" fill-rule="evenodd"/>
+                </svg>
+            </div>
+        </div>
+
+        <button id="save-btn" class="mt-4 w-full bg-lime-400 hover:bg-lime-300 text-gray-950 font-bold text-lg py-2 rounded-md transition-all shadow-[0_0_15px_rgba(163,230,53,0.3)] hover:shadow-[0_0_20px_rgba(163,230,53,0.5)]">
+            Save
+        </button>
+    </div>
+</div>
+<script src="popup.js"></script>
+</body>
+</html>

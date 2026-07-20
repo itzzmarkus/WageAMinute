@@ -1,0 +1,17 @@
+{
+  "name": "wage-a-minute",
+  "version": "1.0.0",
+  "description": "",
+  "main": "content.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "devDependencies": {
+    "@tailwindcss/cli": "^4.3.3",
+    "@tailwindplus/elements": "^1.0.22",
+    "tailwindcss": "^4.3.3"
+  }
+}

@@ -1,0 +1,16 @@
+{
+  "manifest_version": 3,
+  "name": "Wage a Minute!",
+  "version": "1.0",
+  "description": "Converts prices to working hours.",
+  "permissions": ["storage"],
+  "action": {
+    "default_popup": "popup.html"
+  },
+  "content_scripts": [
+    {
+      "matches": ["<all_urls>"],
+      "js": ["content.js"]
+    }
+  ]
+}
