@@ -6,6 +6,10 @@ Wage A Minute! replaces all prices with hours / minutes required. For example,  
 
 I tested this on Firefox and Chrome, and it seems like it works -- however this was just a day project and I didn't spend much time on it.
 
+<img width="2488" height="1350" alt="Screenshot From 2026-07-20 12-37-20" src="https://github.com/user-attachments/assets/eacff26a-e589-4290-92eb-3124dd330dd6" />
+<img width="2488" height="1350" alt="Screenshot From 2026-07-20 12-38-42" src="https://github.com/user-attachments/assets/4d2210b4-c390-4a0e-871e-cf44626edc39" />
+
+
 # Installation
 
 Firefox: go to `about:debugging#/runtime/this-firefox`, "Load Temporary Add-on" and select this project's manifest.json.
